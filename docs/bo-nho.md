@@ -27,5 +27,14 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - 30/11: 292 tên hàng hóa đơn chưa ghép mã, 202 phiếu nhập chưa gắn "đã thanh toán", 97 hóa đơn bán ngoài sàn chưa ghi đủ tiền.
 
 
+## Việc đã làm
+- 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. 400 hàng hoàn chưa xác nhận kho trên Nhanh. Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.
+
+## Kinh nghiệm công cụ
+- tra_hang chỉ trả 40 yêu cầu lỗi shop gần nhất/lần và 8 lý do đầu → gọi thêm theo từng shop để có mẫu lớn hơn; SPP sku=null.
+- Cổng Lark: gọi bằng Python urllib phải đặt header user-agent (mặc định bị 403); curl chạy bình thường. Thêm khối: POST /open-apis/docx/v1/documents/<id>/blocks/<id>/children (heading2=4, text=2, bullet=12, ordered=13).
+
 ## Việc đang dở
-- (chưa có)
+- Chuyển chủ sở hữu docx T8vXdg3MooUEUqxyS8qjGpztpye cho chủ shop: đang chờ Điều phối gửi openid chủ shop.
+- Chờ Hệ thống: tra_hang lấy toàn bộ + gộp theo SKU + tỷ lệ/số bán; ghép SKU null; kiểm trường kho_nhan.
+- Tuần sau (~09/12): đo lại tỷ lệ lỗi shop & số hàng hoàn chưa xác nhận để xem đề xuất có tác dụng.
