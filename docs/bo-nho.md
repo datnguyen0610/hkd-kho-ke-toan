@@ -28,13 +28,14 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 
 
 ## Việc đã làm
-- 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. 400 hàng hoàn chưa xác nhận kho trên Nhanh. Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.
+- 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. (Cập nhật: số đầy đủ → nhóm nặng nhất CK-CAROH 7 lượt ≈6,6% lốc bán; MBMT vòi bơm syrup/bình siro 17 lượt; ca đong MBMT 17; MNR 30.) Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.
 
 ## Kinh nghiệm công cụ
-- tra_hang chỉ trả 40 yêu cầu lỗi shop gần nhất/lần và 8 lý do đầu → gọi thêm theo từng shop để có mẫu lớn hơn; SPP sku=null.
+- tra_hang có `kieu`: "loi_shop" (toàn bộ, 200 dòng/lần, `tu` để xem tiếp) và "theo_san_pham" (gộp theo sản phẩm; kết quả lớn ~90KB → đọc file bằng python). tien_hoan là của cả yêu cầu. SPP sku=null → gộp theo tên; ERP đang làm bảng mã đơn → mã Nhanh + người/giờ đóng gói.
+- kho_nhan (xác nhận hàng hoàn): tính năng mở 01/12, chỉ đơn trả từ 01/12 mới cần → ô trống trước đó KHÔNG phải chưa nhận.
+- Chuyển chủ sở hữu / nhắn chủ shop qua cổng Lark: member_id "CHU_SHOP", member_type "openid" (cổng tự thay).
 - Cổng Lark: gọi bằng Python urllib phải đặt header user-agent (mặc định bị 403); curl chạy bình thường. Thêm khối: POST /open-apis/docx/v1/documents/<id>/blocks/<id>/children (heading2=4, text=2, bullet=12, ordered=13).
 
 ## Việc đang dở
-- Chuyển chủ sở hữu docx T8vXdg3MooUEUqxyS8qjGpztpye cho chủ shop: đang chờ Điều phối gửi openid chủ shop.
-- Chờ Hệ thống: tra_hang lấy toàn bộ + gộp theo SKU + tỷ lệ/số bán; ghép SKU null; kiểm trường kho_nhan.
+- Chờ Hệ thống (ERP): bảng mã đơn Shopee → mã Nhanh + người/giờ đóng gói → khi có: phân tích lỗi theo người/ca đóng gói. ERP kiểm số đơn 24/11.
 - Tuần sau (~09/12): đo lại tỷ lệ lỗi shop & số hàng hoàn chưa xác nhận để xem đề xuất có tác dụng.

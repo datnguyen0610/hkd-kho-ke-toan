@@ -1,5 +1,20 @@
 # Trả hàng LỖI DO SHOP 30 ngày (02/11–01/12/2026) – phân tích khâu đóng gói
 
+## CẬP NHẬT 02/12 (sau khi Hệ thống mở dữ liệu đầy đủ) – đọc phần này trước
+- SỬA mục "400 hàng hoàn chưa xác nhận": tính năng xác nhận hàng hoàn mới mở 01/12, chỉ đơn trả tạo từ 01/12 mới cần xác nhận. Ô trống KHÔNG có nghĩa là kho chưa nhận hàng. Bỏ kết luận rủi ro đó.
+- Đã có bảng gộp theo sản phẩm cho TOÀN BỘ 30 ngày (300 dòng sản phẩm; yêu cầu nhiều món thì mỗi món tính 1 lần → tổng 291 lượt lỗi shop). Xếp nhóm hàng theo số lượt lỗi shop:
+- Hộp/hũ nhựa (XY150G, XY583, B10-8, hũ xốt, hũ flan…): 36 lượt (NDG 19, MBMT 9, SPP 8).
+- Hộp mica nắp rời / kèm dây (MNR…): 30 lượt (NDG 22, MBMT 8) – riêng MNR1515 bị 5, HM-MNR28x35 bị 3.
+- Muỗng/nĩa nhựa: 25 lượt (SPP 10, NDG 10, MBMT 5) – muỗng nhựa 50-100 SPP bị 5, muỗng bọc nilong nhiều màu bị 3 (gửi sai).
+- Ly giấy cupcake (CK-CAROH, CK-CAROXB…): 21 lượt, gần như toàn NDG. **CK-CAROH: 7 lượt lỗi shop / ~106 lốc bán ≈ 6,6% – mã lỗi nặng nhất.**
+- Ca đong: 20 lượt (MBMT 17) – ca đong có nắp 4, PC-CD100-KN 3, PC-CD50-KN 3.
+- Hộp kraft E8552 / E1985 / E1413: 18 lượt (NDG 13, MBMT 5) – chủ yếu khác mô tả.
+- Vòi bơm syrup & bình siro / sữa đặc: 17 lượt, gần như toàn MBMT – vòi bơm syrup Torani/Monin 6, bình siro PC-BINH-TT1.1 5 (vỡ, lỗi, thiếu), bình Matsu 3. → **nhóm mới phát hiện, mẫu 40 dòng trước đó không thấy rõ.**
+- Ly nhựa PP/PET: 16 lượt (SPP 8, MBMT 5, NDG 3) – chủ yếu khác mô tả ("loại dày", dung tích).
+- Hộp nhiều ngăn HGK: 12 lượt; shaker/dụng cụ pha chế: 10 (MBMT); phin cafe: 3.
+- Thứ tự ưu tiên sửa (đổi so với bản đầu): 1) CK-CAROH đếm/cân lốc; 2) nhóm MNR dán nhãn size + nhớ bỏ dây; 3) MBMT vòi bơm & bình siro: kiểm hàng NCC khi nhập + chèn lót chống vỡ; 4) ca đong MBMT nhãn dung tích; 5) muỗng SPP đúng màu; 6) sửa mô tả hộp kraft & ly PP/PET.
+- Phần dưới là bản phân tích đầu (dựa trên mẫu 114 yêu cầu gần nhất); kết luận về khâu đóng gói vẫn giữ.
+
 Nguồn: connector Dữ liệu HKD, công cụ tra_hang (so_ngay=30) + lai_lo_theo_ngay + ban_hang_theo_ma. Dữ liệu lúc 02/12/2026 11:11 (giờ VN). Không có thông tin khách.
 
 ## 1. Kết luận nhanh
