@@ -1,6 +1,7 @@
 # Trả hàng LỖI DO SHOP 30 ngày (02/11–01/12/2026) – phân tích khâu đóng gói
 
 ## CẬP NHẬT 02/12 (sau khi Hệ thống mở dữ liệu đầy đủ) – đọc phần này trước
+- Đã kiểm lại phần bị cắt (bản đầy đủ 363 dòng sản phẩm: NDG 177, MBMT 147, SPP 39): phần đuôi chỉ là sản phẩm 0 lỗi shop, số lỗi NDG (143) và SPP (37) khớp tuyệt đối → xếp hạng trên KHÔNG đổi.
 - SỬA mục "400 hàng hoàn chưa xác nhận": tính năng xác nhận hàng hoàn mới mở 01/12, chỉ đơn trả tạo từ 01/12 mới cần xác nhận. Ô trống KHÔNG có nghĩa là kho chưa nhận hàng. Bỏ kết luận rủi ro đó.
 - Đã có bảng gộp theo sản phẩm cho TOÀN BỘ 30 ngày (300 dòng sản phẩm; yêu cầu nhiều món thì mỗi món tính 1 lần → tổng 291 lượt lỗi shop). Xếp nhóm hàng theo số lượt lỗi shop:
 - Hộp/hũ nhựa (XY150G, XY583, B10-8, hũ xốt, hũ flan…): 36 lượt (NDG 19, MBMT 9, SPP 8).
