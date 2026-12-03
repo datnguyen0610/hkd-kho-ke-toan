@@ -27,6 +27,12 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - 30/11: 292 tên hàng hóa đơn chưa ghép mã, 202 phiếu nhập chưa gắn "đã thanh toán", 97 hóa đơn bán ngoài sàn chưa ghi đủ tiền.
 
 
+## Hồ sơ HKD dùng chung (từ 03/12/2026)
+- Đầu phiên: gọi `ho_so_hkd` (connector Dữ liệu HKD; phan=ho_so|so|tat_ca). Nếu client chưa thấy công cụ → đọc bản Lark docx DyNEdbr5toUoK6xcLQkjIMExpNl qua cổng (GET /open-apis/docx/v1/documents/<id>/raw_content). Mục [Giả thuyết] chưa được chủ shop xác nhận → không nêu như sự thật. Thấy sai → phiếu bao_loi tới dieu_phoi.
+- Điểm liên quan kho: NDG đóng đơn ở Kho NDG; MBMT + SPP đóng chung Kho MBMT + Sạp Bao Bì → so tỷ lệ lỗi đóng gói theo KHO, không chỉ theo shop (MBMT 1,57% vs SPP 0,89% cùng kho → khác biệt do loại hàng: dụng cụ pha chế nhiều size/dễ vỡ).
+- Công ty NDG là pháp nhân khác (đơn nhãn CTY trên Nhanh) – không trộn số. HKD thuế 1% GTGT + 0,5% TNCN, VAT đầu vào không khấu trừ, giá vốn Nhanh đã gồm VAT 8%. Bán sỉ không cộng vào tốc độ bán / đề xuất nhập.
+- 66–96% doanh thu mỗi shop nằm ở mã bán chung nhiều shop → tồn kho phải nhìn theo mã, không theo shop.
+
 ## Việc đã làm
 - 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. (Cập nhật: số đầy đủ → nhóm nặng nhất CK-CAROH 7 lượt ≈6,6% lốc bán; MBMT vòi bơm syrup/bình siro 17 lượt; ca đong MBMT 17; MNR 30.) Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.
 
