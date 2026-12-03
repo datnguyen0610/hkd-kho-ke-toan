@@ -41,10 +41,10 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 ## Kinh nghiệm công cụ
 - tra_hang có `kieu`: "loi_shop" (toàn bộ, 200 dòng/lần, `tu` để xem tiếp) và "theo_san_pham" (gộp theo sản phẩm, có tong_san_pham/con_tiep; gọi THEO TỪNG SHOP cho gọn; `tu`, so_ngay nhận cả chuỗi số; schema trong phiên có thể cũ nhưng kieu mới vẫn gọi được). tien_hoan là của cả yêu cầu. SPP sku=null → gộp theo tên; ERP đang làm bảng mã đơn → mã Nhanh + người/giờ đóng gói.
 - kho_nhan (xác nhận hàng hoàn): tính năng mở 01/12, chỉ đơn trả từ 01/12 mới cần → ô trống trước đó KHÔNG phải chưa nhận.
-- tra_hang kieu "theo_ma_nhanh" (gộp theo mã Nhanh đơn gốc; số chắc chắn = yc_don_1_ma / loi_shop_don_1_ma; chỉ đơn từ 01/11) và "theo_nguoi_dong" (người đóng gói; chỉ đơn từ 02/12; CHƯA có tổng đơn mỗi người → không kết luận ai đóng ẩu từ số tuyệt đối).
+- tra_hang kieu "theo_ma_nhanh" (gộp theo mã Nhanh đơn gốc; số chắc chắn = yc_don_1_ma / loi_shop_don_1_ma; chỉ đơn từ 01/11) và "theo_nguoi_dong" LUÔN TRỐNG: Nhanh không lưu người đóng gói (packedById=0, order/history không có người thao tác – Điều phối xác nhận 03/12). Muốn truy theo người → kho tự ghi nhận ở khâu đóng gói, chỉ làm khi chủ shop yêu cầu.
 - Chuyển chủ sở hữu / nhắn chủ shop qua cổng Lark: member_id "CHU_SHOP", member_type "openid" (cổng tự thay).
 - Cổng Lark: gọi bằng Python urllib phải đặt header user-agent (mặc định bị 403); curl chạy bình thường. Thêm khối: POST /open-apis/docx/v1/documents/<id>/blocks/<id>/children (heading2=4, text=2, bullet=12, ordered=13).
 
 ## Việc đang dở
-- Chờ Hệ thống (ERP): bảng mã đơn Shopee → mã Nhanh + người/giờ đóng gói → đã có kieu theo_ma_nhanh/theo_nguoi_dong, dữ liệu vào sau lượt ERP kế; ~09/12 chạy lại theo mã Nhanh (tính tỷ lệ/số bán) + theo người đóng (khi có tổng đơn/người). ERP kiểm số đơn 24/11.
+- Chờ Hệ thống (ERP): bảng mã đơn Shopee → mã Nhanh + người/giờ đóng gói → đã có kieu theo_ma_nhanh/theo_nguoi_dong, dữ liệu vào sau lượt ERP kế; ~09/12 chạy lại theo mã Nhanh (tính tỷ lệ/số bán) (KHÔNG có dữ liệu người đóng; chỉ phân tích theo kho 336/J2 và theo khâu soạn/đóng suy từ lý do). ERP kiểm số đơn 24/11.
 - Tuần sau (~09/12): đo lại tỷ lệ lỗi shop & số hàng hoàn chưa xác nhận để xem đề xuất có tác dụng.
