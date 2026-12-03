@@ -29,7 +29,9 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 
 ## Hồ sơ HKD dùng chung (từ 03/12/2026)
 - Đầu phiên: gọi `ho_so_hkd` (connector Dữ liệu HKD; phan=ho_so|so|tat_ca). Nếu client chưa thấy công cụ → đọc bản Lark docx DyNEdbr5toUoK6xcLQkjIMExpNl qua cổng (GET /open-apis/docx/v1/documents/<id>/raw_content). Mục [Giả thuyết] chưa được chủ shop xác nhận → không nêu như sự thật. Thấy sai → phiếu bao_loi tới dieu_phoi.
-- Điểm liên quan kho: NDG đóng đơn ở Kho NDG; MBMT + SPP đóng chung Kho MBMT + Sạp Bao Bì → so tỷ lệ lỗi đóng gói theo KHO, không chỉ theo shop (MBMT 1,57% vs SPP 0,89% cùng kho → khác biệt do loại hàng: dụng cụ pha chế nhiều size/dễ vỡ).
+- Kho (chủ shop chốt 03/12): KHO 336 đóng đơn NDG (4 người: 2 soạn, 2 đóng gói); KHO J2 đóng MBMT + SPP (5 người: 2 soạn, 2 đóng gói, 1 bê hàng). Lỗi shop 30 ngày (02/11–01/12) theo kho: 336 = 120/8.983 đơn = 1,34%; J2 = 129/9.870 = 1,31% → hai kho ngang nhau. Thiếu/gửi sai → khâu SOẠN; vỡ/thiếu phụ kiện → khâu ĐÓNG GÓI.
+- Bán ngoài sàn: lẻ và sỉ cùng 1 giá trên Nhanh. Phân loại mã theo DANH MỤC Nhanh (ho_so_hkd trả danh_muc_top), KHÔNG đoán theo tiền tố mã.
+- (cũ) NDG đóng đơn ở Kho NDG; MBMT + SPP đóng chung Kho MBMT + Sạp Bao Bì → so tỷ lệ lỗi đóng gói theo KHO, không chỉ theo shop (MBMT 1,57% vs SPP 0,89% cùng kho → khác biệt do loại hàng: dụng cụ pha chế nhiều size/dễ vỡ).
 - Công ty NDG là pháp nhân khác (đơn nhãn CTY trên Nhanh) – không trộn số. HKD thuế 1% GTGT + 0,5% TNCN, VAT đầu vào không khấu trừ, giá vốn Nhanh đã gồm VAT 8%. Bán sỉ không cộng vào tốc độ bán / đề xuất nhập.
 - 66–96% doanh thu mỗi shop nằm ở mã bán chung nhiều shop → tồn kho phải nhìn theo mã, không theo shop.
 
