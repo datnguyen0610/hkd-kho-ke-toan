@@ -41,6 +41,8 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - Base Lark "HKD – Lãi lỗ" LdlrbFrKgaMPt4sxSsKjZgTFpSc (không sửa cột hệ thống; muốn cột ghi chú → báo Điều phối). /lailo: chủ shop tự gõ, không tự gửi.
 - 7 ngày đến 04/12 (từ 28/11): MBMT 909 đơn, lãi 27,8tr, 7 lỗ, 76 lãi thấp; NDG 1.565 đơn, 36,9tr, 31 lỗ, 57 lãi thấp; SPP 876 đơn, 18,0tr, 2 lỗ, 31 lãi thấp. Đơn lỗ tiền rất nhỏ (−2,8k/−17,8k/−7k) → trọng tâm là ĐƠN LÃI THẤP & đơn nhỏ.
 - Giá/combo/QC = Marketing + chủ shop duyệt → ghi "Việc chuyển sang".
+- Chủ shop 04/12: phân tích lãi/lỗ chạy 7 NGÀY là đủ; chạy xong LUÔN đưa top mã doanh số (kèm lãi). Báo cáo 04/12: Lark docx Hojzdj0p4oWJYExf6jMjnQnLpjf, nháp output/2026-12-04_lai-lo-7-ngay-top-ma.md.
+- Việc chuyển sang (Marketing, chờ chủ shop duyệt): giá màu siro MS-*210 (→ ≥65–70k), bộ/combo cho nến số + ca đong 50ml + hộp giấy cupcake, giá túi rác EIG & ống hút bọc màng SPP, kiểm giá/voucher DC-2018W.
 
 ## Việc đã làm
 - 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. (Cập nhật: số đầy đủ → nhóm nặng nhất CK-CAROH 7 lượt ≈6,6% lốc bán; MBMT vòi bơm syrup/bình siro 17 lượt; ca đong MBMT 17; MNR 30.) Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.

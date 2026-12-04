@@ -1,4 +1,5 @@
 """Gộp đơn lỗ / lãi thấp theo mã từ kết quả lai_lo_theo_don kieu=danh_sach.
+import signal; signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 Dùng: python3 gop_theo_ma.py <file1.json> [file2.json ...] [--nguong 0.10]
 In: mỗi mã -> số đơn lỗ, số đơn lãi thấp, tổng lãi các đơn đó, DT TB/đơn, % đơn chỉ có 1 mã."""
 import json, sys, re, collections
