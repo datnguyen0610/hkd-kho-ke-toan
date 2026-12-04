@@ -43,6 +43,7 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - Giá/combo/QC = Marketing + chủ shop duyệt → ghi "Việc chuyển sang".
 - Chủ shop 04/12: KHÔNG tạo tài liệu Lark cho đề xuất giá/phân tích trừ khi anh yêu cầu → trả lời trong chat. Lark chủ yếu là NGUỒN DỮ LIỆU để em lấy.
 - Chủ shop 04/12: mục tiêu lãi sau phí sàn 20–25%/mã; muốn danh sách 'giảm giá vốn bao nhiêu %' cho top mã bán tốt (script .claude/skills/lai-lo-don/giam_gia_von.py: GV mục tiêu = DT − phí sàn − mục tiêu×DT). Phân bố 7 ngày: lãi 10–20% = 42% đơn, 20–25% = 28%, ≥25% = 23%, <10% = 6%.
+- 04/12 theo yêu cầu: Lark docx 'Tối ưu giá – top 40 mã bán chạy (lãi mục tiêu 20%)' Q5mHdhsodooHtdxT0P2jUl4bpEb (3 bảng A <16% / B 16–20% / C ≥20%, cột 'Quyết định của anh'). Tạo bảng Lark: .claude/skills/lai-lo-don/lark_bang.py (API descendant, block 31/32).
 - Chủ shop 04/12: phân tích lãi/lỗ chạy 7 NGÀY là đủ; chạy xong LUÔN đưa top mã doanh số (kèm lãi). Báo cáo 04/12: Lark docx Hojzdj0p4oWJYExf6jMjnQnLpjf, nháp output/2026-12-04_lai-lo-7-ngay-top-ma.md.
 - Việc chuyển sang (Marketing, chờ chủ shop duyệt): giá màu siro MS-*210 (→ ≥65–70k), bộ/combo cho nến số + ca đong 50ml + hộp giấy cupcake, giá túi rác EIG & ống hút bọc màng SPP, kiểm giá/voucher DC-2018W.
 
