@@ -41,6 +41,8 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - Base Lark "HKD – Lãi lỗ" LdlrbFrKgaMPt4sxSsKjZgTFpSc (không sửa cột hệ thống; muốn cột ghi chú → báo Điều phối). /lailo: chủ shop tự gõ, không tự gửi.
 - 7 ngày đến 04/12 (từ 28/11): MBMT 909 đơn, lãi 27,8tr, 7 lỗ, 76 lãi thấp; NDG 1.565 đơn, 36,9tr, 31 lỗ, 57 lãi thấp; SPP 876 đơn, 18,0tr, 2 lỗ, 31 lãi thấp. Đơn lỗ tiền rất nhỏ (−2,8k/−17,8k/−7k) → trọng tâm là ĐƠN LÃI THẤP & đơn nhỏ.
 - Giá/combo/QC = Marketing + chủ shop duyệt → ghi "Việc chuyển sang".
+- Chủ shop 04/12: KHÔNG tạo tài liệu Lark cho đề xuất giá/phân tích trừ khi anh yêu cầu → trả lời trong chat. Lark chủ yếu là NGUỒN DỮ LIỆU để em lấy.
+- Chủ shop 04/12: mục tiêu lãi sau phí sàn 20–25%/mã; muốn danh sách 'giảm giá vốn bao nhiêu %' cho top mã bán tốt (script .claude/skills/lai-lo-don/giam_gia_von.py: GV mục tiêu = DT − phí sàn − mục tiêu×DT). Phân bố 7 ngày: lãi 10–20% = 42% đơn, 20–25% = 28%, ≥25% = 23%, <10% = 6%.
 - Chủ shop 04/12: phân tích lãi/lỗ chạy 7 NGÀY là đủ; chạy xong LUÔN đưa top mã doanh số (kèm lãi). Báo cáo 04/12: Lark docx Hojzdj0p4oWJYExf6jMjnQnLpjf, nháp output/2026-12-04_lai-lo-7-ngay-top-ma.md.
 - Việc chuyển sang (Marketing, chờ chủ shop duyệt): giá màu siro MS-*210 (→ ≥65–70k), bộ/combo cho nến số + ca đong 50ml + hộp giấy cupcake, giá túi rác EIG & ống hút bọc màng SPP, kiểm giá/voucher DC-2018W.
 
