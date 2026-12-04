@@ -25,7 +25,7 @@ description: Phân tích lãi/lỗ theo ĐƠN và theo MÃ (đơn lỗ, đơn l�
 6b. LUÔN kèm TOP MÃ DOANH SỐ (chủ shop yêu cầu 04/12): `ban_hang_theo_ma` cùng kỳ, từng shop, so_dong 10–15 (doanh thu · lãi · % lãi) + `xep_theo=lai` toàn HKD; phân 3 nhóm: chủ lực lãi tốt ≥25% / kéo doanh số 17–24% / doanh số lớn lãi mỏng ≤15%.
 7. Kết quả: bảng ngắn (mã, shop, số đơn xấu, DT TB/đơn, giá bán, giá nhập, phí sàn %, đề xuất). Trả lời trong CHAT; chỉ tạo tài liệu Lark khi chủ shop yêu cầu. Nếu được yêu cầu → tài liệu Lark (`python3 .claude/skills/lai-lo-don/day_len_lark.py <doc_id> <file.md>` sau khi tạo doc) (chuyển chủ sở hữu `member_id:"CHU_SHOP"`), nháp ở `output/`.
 
-6c. Nếu hỏi 'giảm giá vốn bao nhiêu': `ban_hang_theo_ma` toàn HKD so_dong 40 → điền vào `giam_gia_von.py` → GV/đv hiện tại, GV/đv mục tiêu cho lãi 20% và 25%, % cần giảm, tiền tiết kiệm/30 ngày. Gom mã cùng NCC/cùng giá nhập (VD túi rác EIG 4 size) để đàm phán 1 lần.
+6c. Nếu hỏi 'giảm giá vốn bao nhiêu': `ban_hang_theo_ma` toàn HKD so_dong 40 → điền vào `giam_gia_von.py` → GV/đv hiện tại, GV/đv mục tiêu cho lãi 20% và 25%, % cần giảm, tiền tiết kiệm/30 ngày. Song song `gia_ban_muc_tieu.py`: giá bán TB/đv mục tiêu = GV/đv ÷ (1 − phí sàn% − mục tiêu) và % tăng giá (cho mã không giảm được giá vốn). Giá ở đây là giá THỰC THU trung bình (sau voucher), không phải giá niêm yết. Gom mã cùng NCC/cùng giá nhập (VD túi rác EIG 4 size) để đàm phán 1 lần.
 
 ## Kiểm tra kết quả
 - Σ lãi các shop ở tom_tat ≈ `lai_lo_theo_ngay` cùng kỳ (Điều phối đã kiểm lệch vài chục đồng).
