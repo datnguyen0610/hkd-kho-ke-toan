@@ -1,0 +1,38 @@
+---
+name: lai-lo-don
+description: Phân tích lãi/lỗ theo ĐƠN và theo MÃ (đơn lỗ, đơn lãi thấp <10%, mã kéo lãi xuống) cho 3 shop Shopee, rồi đề xuất giá / combo / đơn tối thiểu cho chủ shop duyệt. Dùng khi chủ shop hỏi "đơn nào lỗ", "mã nào lãi thấp/lãi tốt", "lãi tuần này", "có nên tăng giá/làm combo".
+---
+
+# Lãi/lỗ theo đơn & theo mã
+
+## Định nghĩa (nói đúng với chủ shop)
+- Lãi đơn = doanh thu (phần bán được sau hoàn) − giá vốn (giá nhập gần nhất) − phí sàn (theo từng đơn).
+- Theo NGÀY GIAO THÀNH CÔNG. **TRƯỚC quảng cáo**, chưa trừ chi phí hoàn (`chi_hoan` để riêng) và chi phí cố định → luôn ghi câu này khi báo số.
+- `thieu_gv=1`: đơn có mã thiếu giá vốn → lãi TẠM, cao hơn thực. `hoan_ca=1`: hoàn cả đơn (lãi 0) → bỏ khỏi phân tích lãi thấp.
+- Lãi theo mã (`ban_hang_theo_ma`, `the_san_pham.lai_sau_phi_san`) ĐÃ trừ phí sàn phân bổ theo dòng.
+
+## Bước làm
+1. `tinh_trang_du_lieu` → ghi giờ dữ liệu. `quyet_dinh_chu_shop` (ke_toan, san_pham, marketing) → không đề xuất ngược quyết định cũ.
+2. `lai_lo_theo_don` kieu=tom_tat, so_ngay=7 (tối đa 14) → mỗi shop: số đơn, lãi, đơn lỗ, tiền lỗ, đơn lãi thấp, đơn thiếu giá vốn.
+   Dự phòng HTTP: `GET https://ndg-sync.ndg-ai.workers.dev/nao/lai-lo?so_ngay=7&kieu=tom_tat`.
+3. `lai_lo_theo_don` kieu=danh_sach theo TỪNG shop (300 đơn/lần, xếp lãi thấp nhất trước). Kết quả lớn → client lưu file; nếu `tiep` khác null thì gọi tiếp `tu=<tiep>` đến hết (đơn lãi% thấp nhưng tiền lãi lớn nằm ở trang sau).
+4. Gộp theo mã: `python3 .claude/skills/lai-lo-don/gop_theo_ma.py <file1> [file2…] [--nguong 0.10]` → mã nào xuất hiện nhiều trong đơn lỗ/lãi thấp, DT TB/đơn, bao nhiêu đơn CHỈ có 1 mã đó (đơn nhỏ lẻ).
+5. Với 5–10 mã đứng đầu: `the_san_pham ma=<mã>` → giá bán Nhanh, giá nhập gần nhất + NCC, tồn, bán 30 ngày từng shop; `ban_hang_theo_ma sku=<mã>` → `ty_le_phi_san_theo_don_phan_tram`.
+6. Chẩn đoán từng mã (chọn 1):
+   - Đơn nhỏ (DT/đơn < ~30k): phí sàn cố định/đơn ăn hết lãi → đề xuất đơn tối thiểu, bán theo bộ/lốc, combo kèm mã lãi tốt.
+   - Giá bán thấp so với giá nhập (biên < ~35% trước phí sàn ~30%): đề xuất giá mới = giá nhập ÷ (1 − 0,31 − biên mục tiêu).
+   - Thiếu giá vốn: ghi "Yêu cầu cho Hệ thống / kế toán: bổ sung phiếu nhập".
+7. Kết quả: bảng ngắn (mã, shop, số đơn xấu, DT TB/đơn, giá bán, giá nhập, phí sàn %, đề xuất). Dài → tài liệu Lark (chuyển chủ sở hữu `member_id:"CHU_SHOP"`), nháp ở `output/`.
+
+## Kiểm tra kết quả
+- Σ lãi các shop ở tom_tat ≈ `lai_lo_theo_ngay` cùng kỳ (Điều phối đã kiểm lệch vài chục đồng).
+- Ghi rõ đã đọc bao nhiêu đơn / tổng bao nhiêu (nếu chưa đọc hết các trang).
+- Không nêu tên/SĐT khách; mã đơn chỉ dùng khi cần tra.
+
+## Ranh giới
+- Đề xuất giá / combo / QC = việc Marketing + chủ shop duyệt → ghi mục "Việc chuyển sang" (Marketing), KHÔNG tự sửa giá trên Nhanh/Shopee.
+- Mặt tiền cho người: Base Lark "HKD – Lãi lỗ" (LdlrbFrKgaMPt4sxSsKjZgTFpSc; bảng Theo ngày / Sản phẩm 30 ngày / Đơn hàng; tối đa 2.000 dòng/bảng). KHÔNG sửa cột hệ thống. Chủ shop gõ /lailo trong chat bot để xem thẻ biểu đồ — không tự gửi.
+- Cần thêm cột/số → send_message Điều phối (cần gì, để làm gì, ví dụ).
+
+## Lịch sử chạy
+- 04/12/2026 chạy thử MBMT 7 ngày (300/909 đơn đầu): 70 đơn lỗ/lãi <10%; đứng đầu PC-CD50-KN (ca đong 50ml) 25 đơn, DT TB 9.500đ, toàn đơn 1 mã → nhóm "đơn nhỏ"; HGK-NM-6/NM-4 (hộp giấy cupcake) 18 đơn ~7–9k; màu siro MS-*210 nhiều đơn lãi thấp ở giá 55–82k → cần xem giá nhập.
