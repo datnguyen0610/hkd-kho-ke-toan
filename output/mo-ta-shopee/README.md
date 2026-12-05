@@ -1,0 +1,3 @@
+# Kiểm bảng "Mô tả Shopee (đã làm sạch)" – 05/12/2026
+Base HKD – Sản phẩm & tư vấn (QsQibTu0DaZbh1sFf1kjaK9vpxb / tblGNYxZ1raw4Rxt). Script chạy trong scratchpad: match.py → match2.py (dò mã Nhanh qua /nao/san-pham?tim=, tên phải có dấu) → decide.py (A: mã có trong tên tin; B: tên trùng hoàn toàn; C: chưa chắc, ghi 3 ứng viên; D: không thấy) → write.py (batch_update cột Mã SKU chốt (kho) / Ghi chú kho / Kho kiểm; không ghi đè ô người đã điền).
+Kết quả: 224 nhóm chưa ghép → A 49 + B 32 điền mã; C 105 ghi ứng viên; D 38 không thấy. 24 nhóm chất liệu: 4 gộp nhầm (N001, N288, N313, N469), còn lại ghi nhận định.

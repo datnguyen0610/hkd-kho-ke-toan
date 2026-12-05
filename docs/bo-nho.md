@@ -48,6 +48,7 @@ Kho và kế toán là MỘT CHUỖI, luôn nối hai đầu khi trả lời:
 - Việc chuyển sang (Marketing, chờ chủ shop duyệt): giá màu siro MS-*210 (→ ≥65–70k), bộ/combo cho nến số + ca đong 50ml + hộp giấy cupcake, giá túi rác EIG & ống hút bọc màng SPP, kiểm giá/voucher DC-2018W.
 
 ## Việc đã làm
+- 05/12/2026 – (Điều phối giao, chủ shop yêu cầu) Kiểm bảng 'Mô tả Shopee (đã làm sạch)' Base QsQibTu0DaZbh1sFf1kjaK9vpxb/tblGNYxZ1raw4Rxt: 224 nhóm chưa ghép → 81 điền Mã SKU chốt (49 theo mã trong tên, 32 theo tên trùng), 105 ghi 3 ứng viên, 38 không thấy mã; 12 nhóm tin Shopee còn nhưng mọi mã Nhanh đã ngừng bán (ruy băng RB-*, phụ kiện id*, máy hàn túi, phới SPT-21cm…). 24 nhóm chất liệu: 4 gộp nhầm (N001, N288, N313, N469). Cột 'Kho kiểm' để nhân viên kho xác nhận thật (em không đánh 'Đúng'). Script: output/mo-ta-shopee/. Tra danh mục Nhanh: /nao/san-pham?tim=<tên CÓ DẤU> (≤30 kết quả, gồm mã ngừng bán).
 - 02/12/2026 – Phân tích trả hàng LỖI DO SHOP 30 ngày (02/11–01/12): 249 yêu cầu / 20,0tr (thiếu 98, khác mô tả 80, gửi sai 35, lỗi 27, vỡ ~9). Tỷ lệ/đơn: MBMT 1,57%, NDG 1,34%, SPP 0,89%. Điểm nóng: ly cupcake CK-CAROH (thiếu ~4%), hộp mica MNR*, hộp nhiều ngăn HGK*, hộp kraft E8552/E1985 (khác mô tả cả 2 shop), muỗng nhựa SPP (gửi sai màu), ca đong/phin MBMT. (Cập nhật: số đầy đủ → nhóm nặng nhất CK-CAROH 7 lượt ≈6,6% lốc bán; MBMT vòi bơm syrup/bình siro 17 lượt; ca đong MBMT 17; MNR 30.) Bản nháp: output/2026-12-02_tra-hang-loi-shop-30-ngay.md. Lark docx id T8vXdg3MooUEUqxyS8qjGpztpye.
 
 ## Kinh nghiệm công cụ

@@ -1,0 +1,28 @@
+# (kho_kiem or None, ghi chú)
+P="[Kho&KT 05/12] "
+NOTES={
+"N001":("Gộp nhầm – tách nhóm",P+"Gộp nhầm: dĩa NHỰA tròn 14cm (DN-T4614) và ĐĨA GIẤY (TD-020, tin 'SET 200 ĐĨA GIẤY') là 2 sản phẩm khác nhau → tách."),
+"N006":(None,P+"Cùng sản phẩm (hộp bã mía BM-N/BM-T). 1 tin ghi 'bã mía/nhựa' → kho xem hộp có phần nhựa không (cửa sổ/nắp?), nếu không thì sửa tin thành 100% bã mía."),
+"N008":(None,P+"Cùng sản phẩm: thân PET (gọi là mica) + đế giấy. Chỉ khác cách ghi → thống nhất 'Thân nhựa PET (mica) trong suốt, đế giấy cứng'."),
+"N013":(None,P+"Cùng loại ca đong nhựa; 1 tin ghi 'nhựa', tin khác 'PP' → kho xác nhận PP rồi thống nhất. Lưu ý nhóm gộp cả ca 50–500ml (có quai) và 500ml–5L: có thể là 2 dòng hàng, kho xem có cần tách."),
+"N014":(None,P+"Cùng sản phẩm hũ xốt 2oz/4oz; 'nhựa' vs 'PET' chỉ khác độ chi tiết. Kho xác nhận PET hay PP (hũ xốt nắp liền thường là PP) rồi thống nhất."),
+"N035":(None,P+"Cùng sản phẩm: thân giấy, nắp PET. Thống nhất 'Thân giấy phủ PE, nắp PET'."),
+"N040":(None,P+"Bình 3 vòi: tin ghi PP, tin khác LDPE → khác thật, cần kho xem thân bình (bình bóp thường LDPE, nắp/vòi PP)."),
+"N047":(None,P+"Tô kraft: 'nắp PET' và 'lớp PP bên trong' có thể cùng đúng (lòng tráng PP + nắp PET). Kho xác nhận rồi ghi đủ cả 2."),
+"N066":(None,P+"Hộp kraft E1685 (giấy + nắp PET). Tin ghi 'nhựa trong' là nói nắp → thống nhất 'Giấy kraft + nắp PET'."),
+"N081":(None,P+"Dao chà láng mini: lưỡi thép không gỉ + cán nhựa. Máy đọc nhầm 'gốm' → không phải lỗi thật; chỉ cần ghi đủ 'lưỡi thép không gỉ, cán nhựa'."),
+"N091":(None,P+"Dao chà láng: 1 tin ghi 'inox', tin khác 'lưỡi inox, cán gỗ' → thống nhất 'lưỡi inox, cán gỗ' (tên SP có 'CÁN GỖ')."),
+"N092":(None,P+"Dao răng cưa: 1 tin ghi cán gỗ, tin khác chỉ ghi inox → kho xem cán thật là gỗ hay inox/nhựa rồi sửa tin sai."),
+"N102":(None,P+"Hộp đựng bột/đường: 'nhựa' vs 'PP trong suốt' → kho xác nhận PP rồi thống nhất."),
+"N109":(None,P+"Lọ rắc bột: tên SP ghi inox nhưng 1 tin ghi 'inox hoặc nhựa PP' → kho xem có bản nhựa không; nếu chỉ inox thì bỏ chữ 'nhựa PP'."),
+"N130":(None,P+"Không khác thật (silicon = silicone). Không cần sửa."),
+"N134":(None,P+"Không khác thật (cuộn mica = nhựa cứng). Có thể ghi rõ 'nhựa PET/PVC cứng' nếu kho biết."),
+"N135":(None,P+"Không khác thật: âu inox 304 + đáy silicon. Thống nhất ghi đủ."),
+"N288":("Gộp nhầm – tách nhóm",P+"Gộp nhầm: hũ PET (tròn/vuông) và hũ HDPE (trắng đục) là các loại hũ khác nhau → tách theo loại/mã HSC."),
+"N289":(None,P+"Cùng sản phẩm B10-8; 'nhựa trong' vs 'PET' chỉ khác độ chi tiết → thống nhất PET."),
+"N290":(None,P+"Ly sọc PP: 1 tin ghi 'thân PET, nắp PP' → có thể là ly khác (ly PET) bị gộp. Kho xem; nếu khác loại thì chọn 'Gộp nhầm'."),
+"N292":(None,P+"Bình sốt: gộp bình vuông + bình tròn, PP vs LDPE → kho xem từng loại; nếu là 2 dòng hàng khác thì tách."),
+"N309":(None,P+"Găng tay: nhóm gồm găng vải bông và găng tráng bạc (GT-B) → có thể 2 sản phẩm khác; kho xem, nếu khác thì 'Gộp nhầm – tách nhóm'."),
+"N313":("Gộp nhầm – tách nhóm",P+"Gộp nhầm: kệ úp cốc 9 ngăn (PC-K9N) và kệ nghiêng 4 tầng (PC-KEN4T) là 2 sản phẩm khác → tách."),
+"N469":("Gộp nhầm – tách nhóm",P+"Gộp nhầm: hộp đen 2 ngăn HT17 và hộp đen 1 ngăn HT12 là 2 sản phẩm → tách. Chất liệu thống nhất: đế PP, nắp PET (kho xác nhận)."),
+}
